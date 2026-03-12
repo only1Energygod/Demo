@@ -1,0 +1,39 @@
+.shayo {
+  display: flex;
+  width: 500px;
+  height: 300px;
+  font-size: 14px;
+  /* border: 2px solid black;*/
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.oscroh {
+  background-color: white;
+  width: 50%;
+  height: 100%;
+  padding: 5px 15px;
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.bill {
+  display: flex;
+  justify-content: space-evenly;
+}
+.button {
+  background-color: hsl(158, 42%, 18%);
+  border-radius: 4px;
+  display: inline-block;
+  padding: 5px 10px;
+}
+
+h6 {
+  font-family: Montserrat;
+}
